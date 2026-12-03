@@ -268,21 +268,15 @@ Whether you need **remote monitoring, compliance readiness, or 24/7 environmenta
     <br />
     <p className="label">Network Technology</p>
     <p className="value">4G LTE (Cat 1)</p>
-    <p className="value">2G GSM (Fallback)</p>
     <br />
     <p className="label">Supported LTE Bands*</p>
     <p className="value">B1 / B3 / B5 / B8 / B40 / B41 (Region dependent)</p>
     <br />
-    <p className="label">Supported GSM Bands*</p>
-    <p className="value">900 / 1800 MHz</p>
-    <br />
     <p className="label">Tx Power</p>
-    <p className="value">LTE: Up to +23 dBm</p>
-    <p className="value">GSM: Up to +33 dBm</p>
+    <p className="value">Up to +23 dBm</p>
     <br />
     <p className="label">Receiver Sensitivity*</p>
-    <p className="value">LTE: Up to -100 dBm (typical)</p>
-    <p className="value">GSM: Up to -109 dBm (typical)</p>
+    <p className="value">Up to -100 dBm (typical)</p>
     <br />
     <p className="label">Cloud Protocols</p>
     <p className="value">MQTT / HTTPS</p>
@@ -427,7 +421,7 @@ Whether you need **remote monitoring, compliance readiness, or 24/7 environmenta
   </div>
   <div className="spec-block-details">
     <p className="label">Cellular Connectivity</p>
-    <p className="value">4G LTE Cat 1 with 2G fallback (via Quectel EC200)</p>
+    <p className="value">4G LTE Cat 1 (via Quectel EC200)</p>
     <br />
     <p className="label">BLE Connectivity</p>
     <p className="value">For local configuration and diagnostics via Macnman Maya App</p>
@@ -537,7 +531,7 @@ Measurement specifications of the MCTH10:
 
 ### Which cellular networks does the MCTH10 support?
 
-The MCTH10 uses a Quectel EC200 Series module for 4G LTE (Cat 1), 2G GSM (Fallback) connectivity. Supported LTE bands: B1 / B3 / B5 / B8 / B40 / B41 (Region dependent). Supported GSM bands: 900 / 1800 MHz. It takes a Nano SIM and sends data over MQTT / HTTPS.
+The MCTH10 uses a Quectel EC200 Series module for 4G LTE (Cat 1) connectivity. It is a 4G-only device and does not fall back to 2G or 3G. Supported LTE bands: B1 / B3 / B5 / B8 / B40 / B41 (Region dependent). It takes a Nano SIM and sends data over MQTT / HTTPS.
 
 ### What is the IP rating and operating temperature of the MCTH10?
 
@@ -549,4 +543,5 @@ The MCTH10 is configured with the Macnman Maya Android app. Supported uplink mod
 
 ## Related Products and Resources
 
+- Related datasheets: [MacRay CUS X1 4G LTE ultrasonic level sensor](/product/cellular/sensors/macray-cus-x1-4g-lte-ultrasonic-level-sensor)
 - Help: [Warranty terms and conditions](/help/macnman-standard-warranty-terms-and-conditions) and [contact Macnman support](/help/help)

@@ -563,5 +563,5 @@ The MacRay-WU4 can send data to platforms including AWS IoT Core, Microsoft Azur
 
 ## Related Products and Resources
 
-- Related datasheets: [MacRay LUS X1 LoRaWAN ultrasonic level sensor](/product/lorawan/sensors/level-sensors/macray-lorawan-ultrasonic-sensor-sub-four-meter-gen-one), [MacRay-ToF-WXx Wi-Fi Time-of-Flight sensor](/product/wifi/sensors/level-sensors/macray-tof-x-series)
+- Related datasheets: [MacRay CUS X1 4G LTE ultrasonic level sensor](/product/cellular/sensors/macray-cus-x1-4g-lte-ultrasonic-level-sensor), [MacRay LUS X1 LoRaWAN ultrasonic level sensor](/product/lorawan/sensors/level-sensors/macray-lorawan-ultrasonic-sensor-sub-four-meter-gen-one), [MacRay-ToF-WXx Wi-Fi Time-of-Flight sensor](/product/wifi/sensors/level-sensors/macray-tof-x-series)
 - Help: [Warranty terms and conditions](/help/macnman-standard-warranty-terms-and-conditions) and [contact Macnman support](/help/help)

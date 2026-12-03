@@ -223,21 +223,15 @@ The device use same channels for the RS485 & Analog inputs, either can be used a
     <br />
     <p className="label">Network Technology</p>
     <p className="value">4G LTE (Cat 1)</p>
-    <p className="value">2G GSM (Fallback)</p>
     <br />
     <p className="label">Supported LTE Bands*</p>
     <p className="value">B1 / B3 / B5 / B8 / B40 / B41 (Region dependent)</p>
     <br />
-    <p className="label">Supported GSM Bands*</p>
-    <p className="value">900 / 1800 MHz</p>
-    <br />
     <p className="label">Tx Power</p>
-    <p className="value">LTE: Up to +23 dBm</p>
-    <p className="value">GSM: Up to +33 dBm</p>
+    <p className="value">Up to +23 dBm</p>
     <br />
     <p className="label">Receiver Sensitivity*</p>
-    <p className="value">LTE: Up to -100 dBm (typical)</p>
-    <p className="value">GSM: Up to -109 dBm (typical)</p>
+    <p className="value">Up to -100 dBm (typical)</p>
     <br />
     <p className="label">Cloud Protocols</p>
     <p className="value">MQTT / HTTPS</p>
@@ -491,7 +485,7 @@ The MacSync CX1 provides the following interfaces:
 
 ### Which cellular networks does the MacSync CX1 support?
 
-The MacSync CX1 uses a Quectel EC200 Series module for 4G LTE (Cat 1), 2G GSM (Fallback) connectivity. Supported LTE bands: B1 / B3 / B5 / B8 / B40 / B41 (Region dependent). Supported GSM bands: 900 / 1800 MHz. It takes a Nano SIM and sends data over MQTT / HTTPS.
+The MacSync CX1 uses a Quectel EC200 Series module for 4G LTE (Cat 1) connectivity. It is a 4G-only device and does not fall back to 2G or 3G. Supported LTE bands: B1 / B3 / B5 / B8 / B40 / B41 (Region dependent). It takes a Nano SIM and sends data over MQTT / HTTPS.
 
 ### How is the MacSync CX1 powered?
 
